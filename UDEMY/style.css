@@ -1,0 +1,405 @@
+* {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+    height: 70px;
+    background-color: #ffffff;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 10px;
+}
+
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.udemy-logo {
+    height: 30px;
+}
+
+/* Border hover effect */
+.border {
+    border: 2px solid transparent;
+}
+
+.border:hover {
+    border: 1.5px solid #b2b2b2;
+}
+
+/* Explore text */
+.add-first {
+    color: #555;
+    font-size: 0.9rem;
+    margin-left: 15px;
+}
+
+
+.nav-search {
+    display: flex;
+    background-color: white;
+    width: 480px;
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    overflow: hidden;
+    transition: all 0.2s ease-in-out;
+    
+}
+
+.nav-search:hover {
+    border: 2px solid hsl(270, 2%, 78%); 
+}
+
+.search-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 0 10px;
+    font-size: 1rem;
+}
+
+.search-icon {
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: white;
+    color: #555;
+    cursor: pointer;
+    order: -1;
+}
+
+.hero-section {
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex;
+    align-items: flex-start;
+    padding: 20px 40px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+
+
+.breadcrumb {
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: flex-start; 
+    
+}
+
+
+.breadcrumb a {
+    text-decoration: none;
+    color:  #c084fc;
+}
+
+.breadcrumb span {
+    color: #999; 
+}
+
+
+.hero-title {
+    font-size: 2.3rem;
+    font-weight: bold;
+    color: white; 
+    margin-top: 10px;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: white;
+    margin-top: 20px;
+}
+
+.hero-extra{
+
+     color: #a78bfa; 
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.hero-update{
+
+     font-size: 0.9rem;
+    color: white;
+    margin-top: 20px;
+    ;
+}
+.hero-language{
+
+     font-size: 0.9rem;
+    color: white;
+    margin-top: 20px;
+    text-decoration: underline;
+}
+
+.created-by {
+    color: white;
+}
+
+.creator-name {
+    color: #a78bfa; 
+    font-weight: bold;
+}
+
+
+.hero-section .created-by {
+    color: white;
+}
+
+.hero-section .creator-name {
+    color: #a78bfa; 
+    font-weight: bold;
+}
+
+.hero-section .last-updated span {
+    color: #a78bfa;
+    text-decoration: underline;
+}
+
+.white-section {
+    background-color: white;
+    color: black;
+    padding: 50px 0;
+    /* height: 100px */
+}
+
+
+/* .white-section {
+    background-color: white;
+    padding: 50px 0;
+} */
+
+.content-box {
+    background-color: #f7f7f7; 
+    width: 60%;
+    margin: auto;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.content-box h2 {
+    color:  #9370DB; 
+    margin-bottom: 15px;
+}
+
+.content-box p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.footer {
+    background-color: #37475a ;
+    color: white;
+    padding: 40px 20px;
+    text-align: left;
+    min-height: 500px; 
+     
+}
+
+.footer-author {
+    color: #9370DB; 
+    font-weight: bold;
+}
+
+
+.footer-content {
+
+    border-bottom: 1px solid white; 
+    padding-bottom: 20px; 
+     font-size: 1.2rem;
+    margin-bottom: 10px;
+
+
+}
+
+.footer-content p {
+    margin: 0;
+    font-size: 14px;
+    
+}
+
+.footer-subtext {
+    font-size: 12px;
+    color: #ccc; 
+    margin-top: 5px;
+
+}
+
+.footer-right {
+    display: flex;
+    gap: 20px; 
+    justify-content: flex-end; 
+      border-bottom: 1px solid white; 
+    padding-bottom: 30px; 
+}
+
+.footer-right p {
+    margin: 0px;   
+}
+
+.footer-panel3{
+
+    background-color: #37475a ;
+    color: white;
+    height:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+   
+}
+
+/* .footer-panel4 ul {
+    list-style: none; /* bullet points hatane ke liye */
+    /* padding: 0;
+}
+
+.footer-panel4 li {
+    font-size: 15px;
+    margin-bottom: 8px;
+    display: inline-block; /* underline sirf text ke neeche aaye */
+    /* border-bottom: 2px solid white; /* underline */
+    /* padding-bottom: 1px;
+}  */ 
+
+
+/* .footer-panel4{
+
+    background-color: #37475a ;
+    color: white;
+    height:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+   
+} */
+
+
+.footer-panel4 {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.footer-panel4 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-panel4 li {
+    font-size: 14px;
+    margin-bottom: 8px;
+     display: inline-block; 
+     border-bottom: 1px solid  transparent; 
+    padding-bottom: 2px;
+     transition: border-color 0.3s ease; 
+}
+
+.footer-panel4 li:hover {
+    border-color: white; 
+      cursor: pointer;
+}
+
+
+.footer-panel5{
+
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #0f1111;
+    color:white;
+    padding: 30px 0;
+    flex-wrap: wrap;
+
+}
+
+
+.footer-panel ul{
+
+    list-style: none;
+    padding: 0;
+    margin-bottom: 50px;
+    
+}
+
+.footer-panel ul:hover{
+
+    text-decoration: underline;
+     cursor: pointer;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
